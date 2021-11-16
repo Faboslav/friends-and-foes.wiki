@@ -1,1 +1,2 @@
- [[Copper Golem]]
+# Mobs
+[[Copper Golem]]
