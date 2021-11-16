@@ -18,7 +18,7 @@ Copper button can be mined only with a stone pickaxe or better. If a block of co
 Copper buttons can be turned into the respective waxed copper buttons by using a honeycomb item on them.
 
 ### Scraping
-Using an axe on a waxed copper button turns it into the respective regular copper button block. In addition, using an axe on an exposed, weathered, or oxidized copper block reverts it one stage to a regular, exposed, or weathered copper block respectively.
+Using an axe on a waxed copper button turns it into the respective regular copper button. In addition, using an axe on an exposed, weathered, or oxidized copper button reverts it one stage to a regular, exposed, or weathered copper button respectively.
 
 ## Usage
 Copper buttons behaves exactly like normal [buttons](https://minecraft.fandom.com/wiki/Button) with one exception tick. When activated, a copper button remains active for specific amount of redstone ticks based on the oxidization.
