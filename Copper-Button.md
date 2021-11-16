@@ -1,4 +1,4 @@
-A copper button is a non-solid block that can provide temporary redstone power for certain amount of ticks based on the oxidized state. It mostly behaves exactly like [Button]
+A copper [button](https://minecraft.fandom.com/wiki/Block_of_Copper#Oxidation) is a non-solid block that can provide temporary redstone power for certain amount of redstone ticks based on the oxidization level.
 
 ## Obtaining
 
@@ -20,5 +20,15 @@ Copper buttons can be turned into the respective waxed copper buttons by using a
 ### Scraping
 Using an axe on a waxed copper button turns it into the respective regular copper button block. In addition, using an axe on an exposed, weathered, or oxidized copper block reverts it one stage to a regular, exposed, or weathered copper block respectively.
 
+## Usage
+Copper buttons behaves exactly like normal [buttons](https://minecraft.fandom.com/wiki/Button) with one exception tick. When activated, a copper button remains active for specific amount of redstone ticks based on the oxidization.
+
+| Oxidization level | Redstone ticks |
+| :--- | :----: |
+| Copper Button or Waxed Copper Button | 10 ticks |
+| Exposed Copper Button or Waxed Exposed Copper Button | 7 ticks |
+| Weathered Copper Button or Waxed Weathered Copper Button | 4 ticks |
+| Oxidized Copper Button or Waxed Weathered Copper Button | 1 tick |
+
 ## Oxidization
-You can read all about oxidization [here](https://minecraft.fandom.com/wiki/Block_of_Copper#Oxidation)
+You can read more about oxidization [here](https://minecraft.fandom.com/wiki/Block_of_Copper#Oxidation)
