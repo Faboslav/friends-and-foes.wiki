@@ -1,11 +1,13 @@
-# Mobs
+# Friends
 [[Allay]]<br/>
-[[Barnacle]]<br/>
 [[Copper Golem]]<br/>
+[[Moobloom]]<br/>
+
+# Foes
+[[Barnacle]]<br/>
 [[Great Hunger]]<br/>
 [[Iceologer]]<br/>
 [[Illusioner]]<br/>
-[[Moobloom]]<br/>
 [[Wildfire]]<br/>
 
 # Items
