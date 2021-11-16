@@ -1,6 +1,6 @@
 # Mobs
-[[Allay]]
-[[Barnacle]]
+- [[Allay]]
+- [[Barnacle]]
 [[Copper Golem]]
 [[Great Hunger]]
 [[Iceologer]]
