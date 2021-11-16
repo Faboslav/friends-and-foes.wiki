@@ -1,14 +1,13 @@
 # Mobs
-- [[Allay]]
-- [[Barnacle]]
-[[Copper Golem]]
-[[Great Hunger]]
-[[Iceologer]]
-[[Illusioner]]
-[[Moobloom]]
-[[Wildfire]]
-
+[[Allay]]<br/>
+[[Barnacle]]<br/>
+[[Copper Golem]]<br/>
+[[Great Hunger]]<br/>
+[[Iceologer]]<br/>
+[[Illusioner]]<br/>
+[[Moobloom]]<br/>
+[[Wildfire]]<br/>
 
 # Items
-[[Buttercup]]
-[[Copper Button]]
+[[Buttercup]]<br/>
+[[Copper Button]]<br/>
