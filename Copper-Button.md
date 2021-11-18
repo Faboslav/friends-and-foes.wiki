@@ -8,7 +8,7 @@ Copper button can be mined only with a stone pickaxe or better. If a block of co
 ### Crafting
 | Name | Ingredients | Crafting recipe |
 | :----:  | --- | --- |
-| Copper Button | [Copper Ingot](https://minecraft.fandom.com/wiki/Copper_Ingot) | |
+| Copper Button | [Copper Ingot](https://minecraft.fandom.com/wiki/Copper_Ingot) | [[https://github.com/Faboslav/friends-and-foes/blob/feature/v1.0.0/.github/assets/wiki/crafting/copper_button.png|alt=Copper Button]] |
 | Waxed Copper Button | Waxed Copper Button + [Honeycomb](https://minecraft.fandom.com/wiki/Honeycomb) | |
 | Waxed Exposed Copper Button | Exposed Copper Button + [Honeycomb](https://minecraft.fandom.com/wiki/Honeycomb) | |
 | Waxed Weathered Copper Button | Weathered Copper Button + [Honeycomb](https://minecraft.fandom.com/wiki/Honeycomb) | |
