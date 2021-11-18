@@ -3,7 +3,7 @@ A copper [button](https://minecraft.fandom.com/wiki/Block_of_Copper#Oxidation) i
 ## Obtaining
 
 ### Breaking
-Copper button can be mined only with a stone pickaxe or better. If a block of copper is mined without the use of a pickaxe, it drops nothing.
+Copper button can be mined only with a stone pickaxe or better. If a copper button is mined without the use of a pickaxe, it drops nothing.
 
 ### Crafting
 | Name | Ingredients | Crafting recipe |
