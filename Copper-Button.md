@@ -21,7 +21,7 @@ Copper buttons can be turned into the respective waxed copper buttons by using a
 Using an axe on a waxed copper button turns it into the respective regular copper button. In addition, using an axe on an exposed, weathered, or oxidized copper button reverts it one stage to a regular, exposed, or weathered copper button respectively.
 
 ## Usage
-Copper buttons behaves exactly like normal [buttons](https://minecraft.fandom.com/wiki/Button) with one exception tick. When activated, a copper button remains active for specific amount of redstone ticks based on the oxidization.
+Copper buttons behaves exactly like normal [buttons](https://minecraft.fandom.com/wiki/Button) with one exception. When activated, a copper button remains active for specific amount of redstone ticks based on the oxidization.
 
 | Oxidization level | Redstone ticks |
 | :--- | :----: |
