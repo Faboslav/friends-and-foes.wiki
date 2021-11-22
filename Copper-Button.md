@@ -1,6 +1,6 @@
 <br>
 <p align="center">
-  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/copper_button.svg?raw=true" height="50" alt="Copper Button" title="Copper Button">
+  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/copper_button.svg?raw=true" height="48" alt="Copper Button" title="Copper Button">
 </p>
 
 ***
