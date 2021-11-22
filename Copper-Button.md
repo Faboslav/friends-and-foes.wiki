@@ -1,3 +1,10 @@
+<br>
+<p align="center">
+  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/copper_button.svg?raw=true" height="65" alt="Copper Button" title="Copper Button">
+</p>
+
+***
+
 A copper [button](https://minecraft.fandom.com/wiki/Block_of_Copper#Oxidation) is a non-solid block that can provide temporary redstone power for certain amount of redstone ticks based on the oxidization level.
 
 ## Obtaining
