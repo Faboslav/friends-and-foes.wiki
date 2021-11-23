@@ -10,7 +10,7 @@ Copper golem
 
 | Oxidation level | |
 | :---: | :---: |
-| Unaffected | |
+| Unaffected | ![Unaffected Copper Golem](https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/unaffected.png "Unaffected Copper Golem") |
 | Exposed | |
 | Weathered | |
 | Oxidized |  |
