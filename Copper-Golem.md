@@ -5,6 +5,17 @@
 
 ***
 
+A copper golem is a small neutral mob with funny behaviour. He does not have a specific purpose other than randomly pressing copper buttons.
+
+## Creation
+Copper golems are created by placing one [Copper Block](https://minecraft.fandom.com/wiki/Block_of_Copper), and then placing a [Lightning Rod](https://minecraft.fandom.com/wiki/Lightning_Rod) on top of the copper block.
+
+## Drops
+Copper golems drops 1-3 [Copper Ingots](https://minecraft.fandom.com/wiki/Copper_Ingot) when they die.
+
+## Behaviour
+
+
 ## Oxidation
 Copper golem 
 
