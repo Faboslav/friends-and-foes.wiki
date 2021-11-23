@@ -9,7 +9,7 @@
 Copper golem 
 
 | Oxidation level | a |
-| :---: | |
+| :---: | :---: |
 | Unaffected | |
 | Exposed | |
 | Weathered | |
