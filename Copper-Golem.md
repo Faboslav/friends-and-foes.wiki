@@ -4,3 +4,13 @@
 </p>
 
 ***
+
+## Oxidation level
+Copper golem 
+
+| Oxidation level |  |
+| :---: | |
+| Unaffected | |
+| Exposed |  |
+| Weathered | |
+| Oxidized |  |
