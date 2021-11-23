@@ -30,7 +30,7 @@ Using an axe on a waxed copper button turns it into the respective regular coppe
 ## Usage
 Copper buttons behaves exactly like normal [buttons](https://minecraft.fandom.com/wiki/Button) with one exception. When activated, a copper button remains active for specific amount of redstone ticks based on the oxidization.
 
-| Oxidization level | Redstone ticks |
+| Oxidation level | Redstone ticks |
 | :--- | :----: |
 | Copper Button or Waxed Copper Button | 10 ticks |
 | Exposed Copper Button or Waxed Exposed Copper Button | 7 ticks |
