@@ -8,9 +8,9 @@
 ## Oxidation level
 Copper golem 
 
-| Oxidation level |  |
+| Oxidation level | a |
 | :---: | |
 | Unaffected | |
-| Exposed |  |
+| Exposed | |
 | Weathered | |
 | Oxidized |  |
