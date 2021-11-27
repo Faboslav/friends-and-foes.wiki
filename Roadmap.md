@@ -1,11 +1,11 @@
 <br>
-<p align="center">
-  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/roadmap.svg?raw=true" height="65" title="Roadmap">
+<h1 align="center">
+  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/roadmap.svg?raw=true" height="48" title="Roadmap" alt="Roadmap">
 </p>
 
 ***
 
-Ultimate plan is to first add all of mobs listed below and then hopefully tweak them with some feedback from community to get that vanilla minecraft feeling. Even if i am not currently working on specific mob which is next in line waiting to be implemented. I got already pretty solid ideas for most of the mobs.
+The plan is to first add all of mobs listed below and then hopefully tweak them with some feedback from the community to get that vanilla minecraft feeling. Even when i am not currently working on specific mob which is next in line waiting to be implemented. I already got pretty solid ideas for most of the mobs.
 
 ## Friends
 
