@@ -1,5 +1,5 @@
 <br>
-<h1 align="center">
+<p align="center">
   <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/roadmap.svg?raw=true" height="48" title="Roadmap" alt="Roadmap">
 </p>
 
