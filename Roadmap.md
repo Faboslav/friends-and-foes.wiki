@@ -5,7 +5,7 @@
 
 ***
 
-The plan is to first add all of mobs listed below and then hopefully tweak them with some feedback from the community to get that vanilla minecraft feeling. Even when i am not currently working on specific mob which is next in line waiting to be implemented. I already got pretty solid ideas for most of the mobs.
+The plan is to first add all of [mobs listed below](#user-content-friends) and then hopefully tweak them with some feedback from the community to get that vanilla minecraft feeling. Even when i am not currently working on specific mob which is next in line waiting to be implemented. I already got pretty solid ideas for most of the mobs.
 
 ## Friends
 
