@@ -15,13 +15,18 @@ Copper golems drops 1-3 [Copper Ingots](https://minecraft.fandom.com/wiki/Copper
 
 ## Behaviour
 
-
 ## Oxidation
 Copper golem 
 
 |Unaffected|Expoded|Weathered|Oxidized|
 | :---: | :---: | :---: | :---: |
 | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/unaffected.png?raw=true" alt="Unaffected Copper Golem" title="Exposed Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/exposed.png?raw=true" alt="Exposed Copper Golem" title="Unaffected Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/weathered.png?raw=true" alt="Weathered Copper Golem" title="Weathered Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/oxidized.png?raw=true" alt="Oxidized Copper Golem" title="Oxidized Copper Golem" width="138" height="256"> |
+
+## Waxing
+Copper golems can be turned into the respective waxed copper golems by using a honeycomb item on them.
+
+Scraping
+Using an axe on a waxed copper golem turns it into the respective unaffected copper golem. In addition, using an axe on an exposed, weathered, or oxidized copper golem reverts it one stage to an unaffected, exposed, or weathered copper button respectively.
 
 ## Healing
 Using a copper ingot on a copper golem restores its health by 5♥
