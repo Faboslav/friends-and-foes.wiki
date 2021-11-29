@@ -25,7 +25,7 @@ Copper golem
 ## Waxing
 Copper golems can be turned into the respective waxed copper golems by using a honeycomb item on them.
 
-Scraping
+## Scraping
 Using an axe on a waxed copper golem turns it into the respective unaffected copper golem. In addition, using an axe on an exposed, weathered, or oxidized copper golem reverts it one stage to an unaffected, exposed, or weathered copper button respectively.
 
 ## Healing
