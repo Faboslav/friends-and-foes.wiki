@@ -20,8 +20,6 @@ Copper golems wander around a world and look at . They spin their head just for 
 If a copper golem is nearby to one or multiple [copper button/s](https://github.com/Faboslav/friends-and-foes/wiki/Copper-Button) of any state, the copper golem will randomly choose one and it will move toward the button and it will try to press it.
 
 ## Oxidation
-Copper golem 
-
 |Unaffected|Expoded|Weathered|Oxidized|
 | :---: | :---: | :---: | :---: |
 | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/unaffected.png?raw=true" alt="Unaffected Copper Golem" title="Exposed Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/exposed.png?raw=true" alt="Exposed Copper Golem" title="Unaffected Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/weathered.png?raw=true" alt="Weathered Copper Golem" title="Weathered Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/oxidized.png?raw=true" alt="Oxidized Copper Golem" title="Oxidized Copper Golem" width="138" height="256"> |
