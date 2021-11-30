@@ -5,7 +5,8 @@
 
 ***
 
-The plan is to first add all of mobs listed below and then hopefully tweak them with some feedback from the community to get that vanilla minecraft feeling. Even when i am not currently working on specific mob which is next in line waiting to be implemented. I already got pretty solid ideas for most of the mobs.
+The main goal is to add all of the mobs listed below.
+I already got pretty solid ideas for most of the mobs and features but you are more than welcome to [share your ideas or give some feedback].
 
 ## Friends
 
@@ -19,3 +20,5 @@ The plan is to first add all of mobs listed below and then hopefully tweak them 
 - [ ] Barnacle
 - [ ] Great Hunger
 - [ ] Wildfire
+
+[share your ideas or give some feedback]: https://github.com/Faboslav/friends-and-foes/issues/new?assignees=Faboslav&labels=feature&template=feature_request.md&title=
