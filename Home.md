@@ -1,1 +1,18 @@
-Welcome to the friends-and-foes wiki!
+# Friends
+[[Allay]]<br/>
+[[Copper Golem]]<br/>
+[[Moobloom]]<br/>
+
+# Foes
+[[Barnacle]]<br/>
+[[Great Hunger]]<br/>
+[[Iceologer]]<br/>
+[[Illusioner]]<br/>
+[[Wildfire]]<br/>
+
+# Blocks/Items
+[[Buttercup]]<br/>
+[[Copper Button]]<br/>
+
+## Village/Villagers
+[[Beekeeeper]]
