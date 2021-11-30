@@ -4,3 +4,10 @@
 </p>
 
 ***
+
+Mooblooms are buttercup-covered variants of [cows] exclusive to the [flower forest] biome.
+
+[cows]: https://minecraft.fandom.com/wiki/Cow
+[flower forest]: https://minecraft.fandom.com/wiki/Forest#Flower_forest
+
+### Spawning
