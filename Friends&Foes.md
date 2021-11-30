@@ -1,3 +1,10 @@
+<br>
+<p align="center">
+    <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/title.svg?raw=true" width="500" height="48" title="Friends&Foes" alt="Friends&Foes">
+</p>
+
+***
+
 # Friends
 [[Allay]]<br/>
 [[Copper Golem]]<br/>
