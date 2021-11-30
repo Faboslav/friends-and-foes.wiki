@@ -12,6 +12,7 @@
 
 # Blocks/Items
 [[Buttercup]]<br/>
+[[Beehives]]<br/>
 [[Copper Button]]<br/>
 
 # Village
