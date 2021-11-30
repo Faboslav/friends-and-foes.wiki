@@ -10,6 +10,6 @@
 [[Illusioner]]<br/>
 [[Wildfire]]<br/>
 
-# Items
+# Blocks/Items
 [[Buttercup]]<br/>
 [[Copper Button]]<br/>
