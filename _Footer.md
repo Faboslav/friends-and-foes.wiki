@@ -1,0 +1,1 @@
+Keep in mind that all content is currently work in progress. If you encounter any bug or crash, please [report it to me using issue tracker](https://github.com/Faboslav/friends-and-foes/issues/new/choose).
