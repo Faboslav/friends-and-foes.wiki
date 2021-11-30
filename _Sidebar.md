@@ -15,5 +15,5 @@
 [[Beehives]]<br/>
 [[Copper Button]]<br/>
 
-# Village
+# Village/Villagers
 [[Beekeeeper]]
