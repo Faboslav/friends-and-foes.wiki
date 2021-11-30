@@ -13,7 +13,7 @@ Moobloom can spawn in flower forest biomes in herds of 2–4 when the light leve
 ### Breeding
 A pair of mooblooms can breed after being given wheat. A moobloom cannot be bred with a cow unless the moobloom has been sheared.
 
-Baby mooblooms do not have buttercups on their backs. Buttercups appear once the baby grows to an adult.
+Baby mooblooms do not have [buttercups] on their backs. Buttercups appear once the baby grows to an adult.
 
 ## Drops
 When an adult moobloom is killed, it drops:
@@ -24,7 +24,7 @@ When an adult moobloom is killed, it drops:
 
 Upon successful breeding, 1–7 is dropped.
 
-Shearing a mooblooms drops 5 buttercups and turns the moobloom into a normal cow, emitting a smaller version of the explosion particle. The mooblooms don't grow back.
+Shearing a mooblooms drops 5 [buttercups] and turns the moobloom into a normal cow, emitting a smaller version of the explosion particle. The mooblooms don't grow back.
 
 Like other baby animals, killing a baby mooblooms yields no items or experience.
 
