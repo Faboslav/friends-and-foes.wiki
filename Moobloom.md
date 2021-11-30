@@ -7,9 +7,6 @@
 
 Mooblooms are buttercup-covered variants of [cows] exclusive to the [flower forest] biome.
 
-[cows]: https://minecraft.fandom.com/wiki/Cow
-[flower forest]: https://minecraft.fandom.com/wiki/Forest#Flower_forest
-
 ## Spawning
 Moobloom can spawn in flower forest biomes in herds of 2–4 when the light level is 9 or higher and on Grass. They do not naturally spawn in any other biome.
 
@@ -39,3 +36,8 @@ When walking, there is a chance that flower will spawn on the ground. With each 
 
 ### Bees
 When bee is nearby to the moobloom, the bee will try to pollinate flowers on mooblooms back.
+
+[cows]: https://minecraft.fandom.com/wiki/Cow
+[flower forest]: https://minecraft.fandom.com/wiki/Forest#Flower_forest
+[buttercup]: https://github.com/Faboslav/friends-and-foes/wiki/Buttercup
+[buttercups]: https://github.com/Faboslav/friends-and-foes/wiki/Buttercup
