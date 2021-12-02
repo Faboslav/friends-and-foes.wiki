@@ -1,11 +1,13 @@
 <br>
 <p align="center">
-  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/copper_golem.svg?raw=true" height="48" alt="Copper Golem" title="Copper Golem">
+  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/copper_golem.png?raw=true" height="48" alt="Copper Golem" title="Copper Golem">
 </p>
 
 ***
 
 A copper golem is a small neutral mob with funny behaviour. He does not have a specific purpose other than randomly pressing copper buttons.
+
+<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/copper_golem.svg?raw=true" height="48" alt="Copper Golems" title="Copper Golems">
 
 ## Spawning
 ### Creation
