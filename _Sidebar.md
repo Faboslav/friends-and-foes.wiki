@@ -1,5 +1,5 @@
 # Friends
-[[Allay]]<br/>
+[[Glare]]<br/>
 [[Copper Golem]]<br/>
 [[Moobloom]]<br/>
 
