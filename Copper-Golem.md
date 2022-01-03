@@ -17,7 +17,7 @@ Copper golems are created by placing one copper block, and then placing a lightn
 Copper golems drops 1-3 [Copper Ingots](https://minecraft.fandom.com/wiki/Copper_Ingot) when they die.
 
 ## Behaviour
-Copper golems wander around a world and look at . They spin their head just for fun.
+Copper golems wander around a world. They spin their head just for fun.
 
 If a copper golem is nearby to one or multiple [copper button/s](https://github.com/Faboslav/friends-and-foes/wiki/Copper-Button) of any state, the copper golem will randomly choose one and it will move toward the button and it will try to press it.
 
