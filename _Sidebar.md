@@ -1,6 +1,6 @@
 # Friends
-[[Glare]]<br/>
 [[Copper Golem]]<br/>
+[[Glare]]<br/>
 [[Moobloom]]<br/>
 
 # Foes
