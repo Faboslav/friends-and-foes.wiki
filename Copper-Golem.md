@@ -11,7 +11,7 @@ A copper golem is a small neutral mob with funny behaviour. He does not have a s
 
 ## Spawning
 ### Creation
-Copper golems are created by placing one copper block, and then placing a lightning rod on top of the copper block. Copper golems always spawn with unaffected oxidation level.
+Copper golems are created by first placing any waxed or unwaxed variant of copper block as a bottom block, carved pumpkin or jack o'lantern as a middle block, and then placing a lightning rod on top of the pumpkin block.
 
 ## Drops
 Copper golems drops 1-3 [Copper Ingots](https://minecraft.fandom.com/wiki/Copper_Ingot) when they die.
