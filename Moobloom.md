@@ -22,7 +22,8 @@ When an adult moobloom is killed, it drops:
 
 * 0–2 Leather. The maximum amount is increased by 1 per level of looting, for a maximum of 0-5 with Looting III.
 * 1–3 Raw Beef (Steak if killed while on fire). The maximum amount is increased by 1 per level of looting, for a maximum of 1-6 with Looting III.
-* 1–3 (when killed by a player or tamed wolf)
+* <span><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6b/Experience_Orb_Value_-32768-2.png/revision/latest?cb=20200216163015&format=original"> 1–3 experience orbs are dropped when killed by a player or tamed wolf.</span>
+* <span><img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6b/Experience_Orb_Value_-32768-2.png/revision/latest?cb=20200216163015&format=original"> 1–7 experience orbs upon successful breeding.</span>
 
 Upon successful breeding, 1–7 is dropped.
 
