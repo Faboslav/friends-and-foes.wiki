@@ -19,7 +19,7 @@ Glares flies like bees and flee from nearby monsters. Untamed glares will also t
 
 If there is a cave vine with glow berries on it within a 12 block radius of a glare, it flies toward the bush and shake them down and then tries to eat them.
 
-Tamed glares will occasionally fly to the dark areas nearby to the owner and become grumpy, letting owner know that monsters can spawn there.
+Tamed glares will occasionally fly to the dark areas withing a 8 block radius and become grumpy, letting owner know that monsters can spawn there.
 
 ## Taming
 Glares can be tamed by feeding them glow berries with 1⁄3 chance of success.
