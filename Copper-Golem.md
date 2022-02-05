@@ -26,7 +26,7 @@ Un-waxed copper golems have four stages of oxidation (including the initial unaf
 
 As the golem begins to oxidize, it gets slower and slower. In the last stage (oxidized state), the golem is transformed into the statue.
 
-|Unaffected|Expoded|Weathered|Oxidized|
+|Unaffected|Exposed|Weathered|Oxidized|
 | :---: | :---: | :---: | :---: |
 | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/unaffected.png?raw=true" alt="Unaffected Copper Golem" title="Exposed Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/exposed.png?raw=true" alt="Exposed Copper Golem" title="Unaffected Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/weathered.png?raw=true" alt="Weathered Copper Golem" title="Weathered Copper Golem" width="138" height="256"> | <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/copper_golem/oxidized.png?raw=true" alt="Oxidized Copper Golem" title="Oxidized Copper Golem" width="138" height="256"> |
 
