@@ -25,7 +25,7 @@ Illusioners can spawn during raids by themselves or riding ravagers. Illusioners
 * 1 Ominous banner, if they spawn as a wave leader in raid or take an ominous banner on the ground.
 * 5 experience orbs are dropped when killed by a player or tamed wolf.
 
-### Behavior
+## Behavior
 Illusioners attack players, villagers, iron golems, and wandering traders within 16 blocks if a raid occurs. He attacks with his spells and his bow, firing an arrow every second.
 
 The Illusioner moves quickly and always tries to maintain a consistent distance between itself and the player, retreating if the player gets too close, and advancing if the player retreats.
