@@ -24,3 +24,27 @@ Illusioners can spawn during raids by themselves or riding ravagers. Illusioners
 * 0–1 Emerald if killed by the player, with an increase by 1 with each level of looting, 0-4 maximum.
 * 1 Ominous banner, if they spawn as a wave leader in raid or take an ominous banner on the ground.
 * 5 experience orbs are dropped when killed by a player or tamed wolf.
+
+### Behavior
+Illusioners attack players, villagers, iron golems, and wandering traders within 16 blocks if a raid occurs. He attacks with his spells and his bow, firing an arrow every second.
+
+The Illusioner moves quickly and always tries to maintain a consistent distance between itself and the player, retreating if the player gets too close, and advancing if the player retreats.
+
+Any illusioner can join a patrol if sufficiently near a patrol captain.
+
+The illusioner has two spells: a spell that blinds its opponent, and a spell that summons illusions and makes the illusioner invisible for an short amount of time.
+
+### Casting blindness
+The illusioner casts its blindness spell only if the regional difficulty is greater than 2.
+
+Upon first engaging a new opponent, an illusioner casts a Blindness effect that lasts for 20 seconds. It signals this attack by raising its arms, making a low pitched sound, and producing a black mist.
+
+The illusioner does not cast this spell more than once on the same opponent, unless it has first shifted its attention to another opponent, and then back to that original opponent.
+
+### Summoning illusions
+When the illusioner is damaged, he teleports away, becomes invisible for three seconds and creates 8 illusions of himself in the circle formation around his original position.
+
+Illusion will behave exactly as the illusioner and will attack same target as the illusioner with its bow.
+Illusion will dissappear on the first hit.
+
+When the real illusioner is killed, all of his illusions disappears immediately.
