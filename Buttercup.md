@@ -10,7 +10,7 @@ Buttercup is a small yellow flower.
 ## Obtaining
 
 ### Natural generation
-This is currently not implemented!
+This is currently not implemented! In the future buttercup could spawn in flower forest and meadow biome.
 
 ### Mob loot
 Shearing a moobloom drops 5 buttercups and turns it into a normal cow.
