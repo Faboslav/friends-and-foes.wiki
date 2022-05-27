@@ -1,10 +1,3 @@
-<br>
-<p align="center">
-  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/buttercup.svg?raw=true" width="352" height="48" alt="Buttercup" title="Buttercup">
-</p>
-
-***
-
 Buttercup is a small yellow flower.
 
 <p align="center">
