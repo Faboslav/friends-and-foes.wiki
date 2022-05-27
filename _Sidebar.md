@@ -5,7 +5,7 @@
 
 # Foes
 [[Barnacle]]<br/>
-[[Great Hunger]]<br/>
+[[Mauler (Great Hunger)]]<br/>
 [[Iceologer]]<br/>
 [[Illusioner]]<br/>
 [[Wildfire]]<br/>
