@@ -1,5 +1,3 @@
-<h1 align="center">Copper Golem</h1>
-
 A copper golem is a small neutral mob with funny behaviour. He does not have a specific purpose other than randomly pressing copper buttons.
 
 <p align="center">
