@@ -1,9 +1,3 @@
-<br>
-<p align="center">
-  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/glare.svg?raw=true" width="191" height="48" alt="Glare" title="Glare">
-</p>
-
-***
 A glare is a small neutral mob exclusive to the [lush caves] biome.
 
 <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/glare/glare.png?raw=true" alt="Flying Glare" title="Flying Glare">
