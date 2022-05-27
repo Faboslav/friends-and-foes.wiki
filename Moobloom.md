@@ -1,10 +1,3 @@
-<br>
-<p align="center">
-  <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/title/moobloom.svg?raw=true" width="340" height="48" alt="Moobloom" title="Moobloom">
-</p>
-
-***
-
 Mooblooms are buttercup-covered variants of [cows] exclusive to the [flower forest] and [meadow] biome.
 
 <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/moobloom/moobloom.png?raw=true" alt="Bee pollinating moobloom's flowers" title="Bee pollinating moobloom's flowers">
