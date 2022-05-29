@@ -14,7 +14,7 @@ Spawned maulers have appearance corresponding to the biomes they spawn in. Maule
 ## Behavior
 Maulers hunt chickens, rabbits, frogs, baby zombies and small slimes, maulers also becomes hostile to a player or other mob that attacks it.
 
-Sometimes maulers can burrow down to the ground bellow and wait there for prey.
+Sometimes maulers can burrow down to the ground bellow and wait there for its prey.
 
 ## Storing and extracting experience points
 
