@@ -6,7 +6,7 @@ Maulers are small neutral mobs exclusive to the [savanna], [badlands] and [deser
 Wolves spawn naturally above [grass blocks] or [dirt] in [savanna], [coarse dirt] or [red sands] in [badlands] or [sand] in [desert].
 
 ## Drops
-Maulers drops all stored experience orbs when killed.
+Maulers drops all stored experience points as experience orbs when killed.
 
 ## Appearance
 Spawned maulers have appearance corresponding to the biomes they spawn in.
