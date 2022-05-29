@@ -14,7 +14,7 @@ Maulers become hostile if attacked by the player.
 [savanna]: https://minecraft.fandom.com/wiki/Savanna
 [badlands]: https://minecraft.fandom.com/wiki/Badlands
 [desert]: https://minecraft.fandom.com/wiki/Desert
-[grass blocks]: https://minecraft.fandom.com/wiki/Grass_block),
+[grass blocks]: https://minecraft.fandom.com/wiki/Grass_block)
 [dirt]: https://minecraft.fandom.com/wiki/Dirt
 [coarse dirt]: https://minecraft.fandom.com/wiki/Coarse_Dirt
 [sand]: https://minecraft.fandom.com/wiki/Sand
