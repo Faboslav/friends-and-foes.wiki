@@ -1,6 +1,6 @@
 Maulers are small neutral mobs exclusive to the [savanna], [badlands] and [desert] biomes.
 
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/socials/images/mauler.png?raw=true" alt="Maulers hunting chicken" title="Maulers hunting chicken">
+<p align="center"><img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/socials/images/mauler.png?raw=true" alt="Maulers hunting chicken" title="Maulers hunting chicken"></p>
 
 ## Spawning
 Wolves spawn naturally above [grass blocks] or [dirt] in [savanna], [coarse dirt] or [red sands] in [badlands] or [sand] in [desert].
