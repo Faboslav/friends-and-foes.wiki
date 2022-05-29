@@ -12,7 +12,13 @@ Maulers drops all stored experience points as experience orbs when killed.
 Spawned maulers have appearance corresponding to the biomes they spawn in.
 
 ## Behavior
+
 Maulers become hostile if attacked by the player.
+
+## Storing and extracting experience points
+
+You can feed maulers by right clicking it with enchanted item/book. It will eat the given item/book and store the experience points in it.
+When mauler does have stored any experience points you can right click on it with the empty [glass bottle(s)] and fill it with experience, thus getting the [Bottle o' Enchanting].
 
 [savanna]: https://minecraft.fandom.com/wiki/Savanna
 [badlands]: https://minecraft.fandom.com/wiki/Badlands
@@ -22,3 +28,5 @@ Maulers become hostile if attacked by the player.
 [coarse dirt]: https://minecraft.fandom.com/wiki/Coarse_Dirt
 [sand]: https://minecraft.fandom.com/wiki/Sand
 [red sand]: https://minecraft.fandom.com/wiki/Sand#Red_Sand
+[glass bottle(s)]: https://minecraft.fandom.com/wiki/Glass_Bottle
+[Bottle o' Enchanting]: https://minecraft.fandom.com/wiki/Bottle_o%27_Enchanting
