@@ -19,7 +19,7 @@ Sometimes maulers can burrow down to the ground bellow and wait there for its pr
 ## Storing and extracting experience points
 
 You can feed maulers by right clicking it with enchanted item/book. It will eat the given item/book and store the experience points in it.
-When mauler does have stored any experience points you can right click on it with the empty [glass bottle(s)] and fill it with experience, thus getting the [Bottle o' Enchanting].
+When mauler does have stored any experience points you can right click on it with an empty [glass bottle(s)] and fill it with experience, thus getting the [Bottle o' Enchanting].
 
 [savanna]: https://minecraft.fandom.com/wiki/Savanna
 [badlands]: https://minecraft.fandom.com/wiki/Badlands
