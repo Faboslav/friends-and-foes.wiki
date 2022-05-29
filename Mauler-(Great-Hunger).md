@@ -9,11 +9,12 @@ Wolves spawn naturally above [grass blocks] or [dirt] in [savanna], [coarse dirt
 Maulers drops all stored experience points as experience orbs when killed.
 
 ## Appearance
-Spawned maulers have appearance corresponding to the biomes they spawn in.
+Spawned maulers have appearance corresponding to the biomes they spawn in. Maulers can vary in size, that means the more experience points is stored in the mauler the bigger it is.
 
 ## Behavior
+Maulers hunt chickens, rabbits, frogs, baby zombies and small slimes, maulers also becomes hostile to a player or other mob that attacks it.
 
-Maulers become hostile if attacked by the player.
+Sometimes maulers can burrow down to the ground bellow and wait there for prey.
 
 ## Storing and extracting experience points
 
