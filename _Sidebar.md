@@ -15,5 +15,12 @@
 [[Beehives]]<br/>
 [[Copper Button]]<br/>
 
+# Structures
+[[Beekeeper Area]]<br/>
+[[Copper Golem Workstation]]<br/>
+[[Iceologer Cabin]]<br/>
+[[Illusioner Shack]]<br/>
+[[Illusioner Training Grounds]]<br/>
+
 # Village/Villagers
 [[Beekeeeper]]
