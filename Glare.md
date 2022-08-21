@@ -1,6 +1,8 @@
 A glare is a small neutral mob exclusive to the [lush caves] biome.
 
+<p align="center">
 <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/curseforge/images/glare.png?raw=true" alt="Flying Glare" title="Flying Glare">
+</p>
 
 [lush caves]: https://minecraft.fandom.com/wiki/Lush_Caves
 
