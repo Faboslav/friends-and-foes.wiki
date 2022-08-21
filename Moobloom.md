@@ -1,6 +1,8 @@
 Mooblooms are buttercup-covered variants of [cows] exclusive to the [flower forest] and [meadow] biome.
 
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/wiki/mob/moobloom/moobloom.png?raw=true" alt="Bee pollinating moobloom's flowers" title="Bee pollinating moobloom's flowers">
+<p align="center">
+<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/curseforge/images/moobloom.png?raw=true" alt="Bee pollinating moobloom's flowers" title="Bee pollinating moobloom's flowers">
+</p>
 
 ## Spawning
 Moobloom can spawn in flower forest biomes in herds of 2–4 when the light level is 9 or higher and on Grass. They do not naturally spawn in any other biome.
