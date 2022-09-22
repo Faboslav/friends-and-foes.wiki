@@ -30,4 +30,4 @@
 [[Illusioner Training Grounds]]<br/>
 
 # Village/Villagers
-[[Beekeeeper]]
+[[Beekeeper]]
