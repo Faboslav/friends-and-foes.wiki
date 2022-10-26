@@ -28,7 +28,7 @@ Copper buttons behaves exactly like normal [buttons](https://minecraft.fandom.co
 | Copper Button or Waxed Copper Button | 10 ticks |
 | Exposed Copper Button or Waxed Exposed Copper Button | 7 ticks |
 | Weathered Copper Button or Waxed Weathered Copper Button | 4 ticks |
-| Oxidized Copper Button or Waxed Weathered Copper Button | 1 tick |
+| Oxidized Copper Button or Waxed Oxidized Copper Button | 1 tick |
 
 ## Oxidization
 You can read more about oxidization [here](https://minecraft.fandom.com/wiki/Block_of_Copper#Oxidation)
