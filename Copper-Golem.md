@@ -1,7 +1,7 @@
 A copper golem is a small neutral mob with funny behaviour. He does not have a specific purpose other than randomly pressing copper buttons.
 
 <p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/curseforge/images/copper_golem.png?raw=true" alt="Unaffected and exposed copper golems" title="Unaffected and exposed copper golems">
+<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/copper_golem.png?raw=true" alt="Unaffected and exposed copper golems" title="Unaffected and exposed copper golems">
 </p>
 
 ## Spawning
