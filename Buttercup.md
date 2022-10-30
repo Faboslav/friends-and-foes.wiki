@@ -1,7 +1,7 @@
 Buttercup is a small yellow flower.
 
 <p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/curseforge/images/buttercup.png?raw=true" alt="Buttercup flower" title="Buttercup flower">
+<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/buttercup.png?raw=true" alt="Buttercup flower" title="Buttercup flower">
 </p>
 
 ## Obtaining
