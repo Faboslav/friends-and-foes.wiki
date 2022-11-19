@@ -17,6 +17,7 @@
 
 # Structures
 [[Beekeeper Area]]<br/>
+[[Citadel]]<br/>
 [[Copper Golem Workstation]]<br/>
 [[Iceologer Cabin]]<br/>
 [[Illusioner Shack]]<br/>
