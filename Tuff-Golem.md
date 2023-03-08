@@ -1,7 +1,7 @@
 A tuff golem is a small passive mob which can hold items for you. When holding right items it can attract certain mobs just like a player.
 
 <p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/copper_golem.png?raw=true" alt="Unaffected and exposed copper golems" title="Unaffected and exposed copper golems">
+<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/tuff_golem.png?raw=true" alt="Tuff Golems in the stronghold library" title="Tuff Golems in the stronghold library">
 </p>
 
 ## Spawning
