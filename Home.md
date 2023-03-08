@@ -6,6 +6,7 @@
 ***
 
 # Friends
+[[Tuff Golem]]<br/>
 [[Copper Golem]]<br/>
 [[Glare]]<br/>
 [[Moobloom]]<br/>
