@@ -1,9 +1,14 @@
-Beekeeper is a final addition to the moobloom feature set, as it completes the cycle and ecosystem between [buttercups](https://github.com/Faboslav/friends-and-foes/wiki/Buttercup), [mooblooms](https://github.com/Faboslav/friends-and-foes/wiki/Moobloom) and [bees](https://minecraft.fandom.com/wiki/Bee).
-Beekeeper can be found in the [beekeeper area](https://github.com/Faboslav/friends-and-foes/wiki/Beekeeper-Area) structure, which can generate as part of the plains, savanna, taiga [villages](https://minecraft.fandom.com/wiki/Village).
+Beekeeper is the final addition to the Moobloom feature set, as it completes the cycle and ecosystem between Buttercups(https://github.com/Faboslav/friends-and-foes/wiki/Buttercup), Mooblooms(https://github.com/Faboslav/friends-and-foes/wiki/Moobloom), and Bees(https://minecraft.fandom.com/wiki/Bee). The Beekeeper can be found in the [Beekeeper Area](https://github.com/Faboslav/friends-and-foes/wiki/Beekeeper-Area) structure, which can generate as part of Plains, Savanna, and Taiga villages(https://minecraft.fandom.com/wiki/Village).
 
 <p align="center">
 <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/beekeeper.png?raw=true" alt="Beekeeper" title="Beekeeper">
 </p>
+
+### Profession/Workstation
+Unemployed villagers can become beekeeper at job site blocks (also referred to as workstations), which is in this case (beehive)[https://github.com/Faboslav/friends-and-foes/wiki/Beehive].
+
+### Behavior
+Once the assigned [beehive](https://minecraft.fandom.com/wiki/Beehive) job site has honey level of 5, beekeeper will try to use shears on it, [Honeycombs](https://minecraft.fandom.com/wiki/Honeycomb) will be dropped on the ground which will drop on the ground and then 
 
 ### Trades
 | Level | Item wanted | Default quantity | Item given | Quantity | Trades until disabled | XP to villager
