@@ -4,7 +4,7 @@ Beekeeper is the final addition to the Moobloom feature set, as it completes the
 <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/beekeeper.png?raw=true" alt="Beekeeper" title="Beekeeper">
 </p>
 
-### Profession/Workstation
+### Profession/Workstation
 Unemployed villagers can become beekeeper at job site blocks (also referred to as workstations), which is in this case (beehive)[https://github.com/Faboslav/friends-and-foes/wiki/Beehive].
 
 ### Behavior
