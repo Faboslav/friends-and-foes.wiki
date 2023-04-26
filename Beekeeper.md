@@ -5,10 +5,10 @@ Beekeeper is the final addition to the Moobloom feature set, as it completes the
 </p>
 
 ### Profession/Workstation
-Unemployed villagers can become beekeeper at job site blocks (also referred to as workstations), which is in this case (beehive)[https://github.com/Faboslav/friends-and-foes/wiki/Beehive].
+Unemployed Villagers can become Beekeepers at Job Site Blocks (also referred to as Workstations), which in this case is the [Beehive](https://github.com/Faboslav/friends-and-foes/wiki/Beehive).
 
 ### Behavior
-Once the assigned [beehive](https://minecraft.fandom.com/wiki/Beehive) job site has honey level of 5, beekeeper will try to use shears on it, [Honeycombs](https://minecraft.fandom.com/wiki/Honeycomb) will be dropped on the ground which will drop on the ground and then 
+Once the assigned [Beehive](https://minecraft.fandom.com/wiki/Beehive) job site has a honey level of 5, the Beekeeper will try to use shears on it. This will cause [Honeycombs](https://minecraft.fandom.com/wiki/Honeycomb) to drop on the ground, and the Beekeeper will then try to collect them.
 
 ### Trades
 | Level | Item wanted | Default quantity | Item given | Quantity | Trades until disabled | XP to villager
