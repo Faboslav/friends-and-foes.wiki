@@ -1,4 +1,4 @@
-Beekeeper is a final addition to the moobloom feature set, as it completes the cycle/ecosystem between [buttercups](https://github.com/Faboslav/friends-and-foes/wiki/Buttercup), [mooblooms](https://github.com/Faboslav/friends-and-foes/wiki/Moobloom) and [bees](https://minecraft.fandom.com/wiki/Bee).
+Beekeeper is a final addition to the moobloom feature set, as it completes the cycle and ecosystem between [buttercups](https://github.com/Faboslav/friends-and-foes/wiki/Buttercup), [mooblooms](https://github.com/Faboslav/friends-and-foes/wiki/Moobloom) and [bees](https://minecraft.fandom.com/wiki/Bee).
 Beekeeper can be found in a new village structure.
 
 <p align="center">
