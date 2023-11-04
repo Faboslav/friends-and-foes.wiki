@@ -1,4 +1,4 @@
-A wildfire crown fragment is an item used to craft [wildfire crown](https://github.com/Faboslav/friends-and-foes/wiki/Wildfire-Crown)
+A wildfire crown fragment is an item used to craft [wildfire crown](https://github.com/Faboslav/friends-and-foes/wiki/Wildfire-Crown).
 
 ### Source
 The only way to obtain [wildfire crown fragments](https://github.com/Faboslav/friends-and-foes/wiki/Wildfire-Crown-Fragment) is to kill the [wildfire](https://github.com/Faboslav/friends-and-foes/wiki/Wildfire).
