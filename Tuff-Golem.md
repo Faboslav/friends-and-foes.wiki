@@ -15,7 +15,7 @@ Tuff Golems can be found in the [strongholds](https://minecraft.fandom.com/wiki/
 Copper golems drops 1-3 [Tuffs](https://minecraft.fandom.com/wiki/Tuff) when they die.
 
 ## Behaviour
-Tuff golems wander around a world. They do occasionally sleep on the position of their spawn.
+Tuff golems wander around a world. They do occasionally sleep on the position of their spawn. It can also attract certain mobs while holding specific items, for example wheat for sheeps.
 
 ## Dyeing
 Tuff golems can be [dyed](https://minecraft.fandom.com/wiki/Dye) to all colors.
