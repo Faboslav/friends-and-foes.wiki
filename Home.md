@@ -4,15 +4,10 @@
 
 ***
 
-<table cellspacing="0" cellpadding="0" style="border: none;">
-	<tbody>
-		<tr>
-			<td><img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp"></td>
-			<td>&emsp;</td>
-			<td><img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp"></td>
-		</tr>
-	</tbody>
-</table>
+<p style="text-align: center; text-wrap: nowrap;">
+<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" width="50%">
+<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp" width="50%">
+</p>
 
 # Friends
 [[Tuff Golem]]<br/>
