@@ -15,7 +15,7 @@
 * [[Wildfire]]
 * [[Zombie Horse]]
 
-# [[Blocks/Items]]
+# Blocks/Items
 * [[Beehives]]
 * [[Buttercup]]
 * [[Copper Button]]
