@@ -4,7 +4,7 @@
 
 ***
 
-<table cellspacing="0" cellpadding="0">
+<table cellspacing="0" cellpadding="0" style="border: none;">
 	<tbody>
 		<tr>
 			<td><img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp"></td>
