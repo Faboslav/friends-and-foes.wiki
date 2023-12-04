@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/logo/logo.jpg?raw=true" title="Friends&Foes" alt="Friends&Foes">
+    <img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/page/logo.png" title="Friends&Foes" alt="Friends&Foes">
 </p>
 
 # Mobs
