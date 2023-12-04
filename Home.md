@@ -1,6 +1,5 @@
-<br>
 <p align="center">
-    <img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/title.svg?raw=true" width="500" height="48" title="Friends&Foes" alt="Friends&Foes">
+    <img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/page/logo.png" title="Friends&Foes" alt="Friends&Foes" width="500">
 </p>
 
 ***
