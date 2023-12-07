@@ -1,7 +1,8 @@
 A glare is a small neutral mob exclusive to the [lush caves] biome.
 
-<p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/glare.png?raw=true" alt="Flying Glare" title="Flying Glare">
+<p align="center" style="text-align: center;">
+	<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/glare_1.webp" width="49.4%">
+	<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/glare_2.webp" width="49.4%">
 </p>
 
 [lush caves]: https://minecraft.fandom.com/wiki/Lush_Caves
@@ -21,7 +22,11 @@ If there is a cave vine with glow berries on it within a 12 block radius of a gl
 
 Tamed glares will occasionally fly to the dark areas withing a 8 block radius and become grumpy, letting owner know that monsters can spawn there.
 
-## Taming
+### Taming
 Glares can be tamed by feeding them glow berries with 1⁄3 chance of success.
 
 Like tamed wolves and cats, a tamed glare follows the player unless it is leashed to the fence, and may teleport if there is a sufficient distance between them and the player. Like all tamed animals upon death, a death message is displayed to its owner.
+
+
+### Breeding
+Glares can be bred using glow berries. After breeding, the parents have a cooldown of 5 minutes before they can breed again.
