@@ -14,6 +14,7 @@
 * [[Illusioner]]
 * [[Mauler (Great Hunger)]]
 * [[Moobloom]]
+* [[Rascal]]
 * [[Tuff Golem]]
 * [[Wildfire]]
 * [[Zombie Horse]]
