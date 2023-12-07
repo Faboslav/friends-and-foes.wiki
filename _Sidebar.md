@@ -1,6 +1,8 @@
 <br>
 <p align="center">
+<a href="https://github.com/Faboslav/friends-and-foes/wiki">
     <img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/page/logo.png" title="Friends&Foes" alt="Friends&Foes">
+</a>
 </p>
 
 # Mobs
