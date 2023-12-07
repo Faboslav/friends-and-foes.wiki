@@ -1,7 +1,8 @@
-Mooblooms are buttercup-covered variants of [cows] exclusive to the [flower forest] and [meadow] biome.
+Mooblooms are buttercup-covered variants of cows exclusive to the flower forest and meadow biome.
 
-<p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/moobloom.png?raw=true" alt="Bee pollinating moobloom's flowers" title="Bee pollinating moobloom's flowers">
+<p align="center" style="text-align: center;">
+	<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/moobloom_1.webp" width="49.4%">
+	<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/moobloom_2.webp" width="49.4%">
 </p>
 
 ## Spawning
@@ -35,8 +36,5 @@ When walking, there is a chance that flower will spawn on the ground. With each 
 ### Bees
 When bee is nearby to the moobloom, the bee will try to pollinate flowers on mooblooms back.
 
-[cows]: https://minecraft.fandom.com/wiki/Cow
-[flower forest]: https://minecraft.fandom.com/wiki/Forest#Flower_forest
-[meadow]: https://minecraft.fandom.com/wiki/Mountains#Meadow
 [buttercup]: https://github.com/Faboslav/friends-and-foes/wiki/Buttercup
 [buttercups]: https://github.com/Faboslav/friends-and-foes/wiki/Buttercup
