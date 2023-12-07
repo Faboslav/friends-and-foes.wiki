@@ -1,11 +1,9 @@
-A glare is a small neutral mob exclusive to the [lush caves] biome.
+A glare is a small neutral mob exclusive to the lush caves biome.
 
 <p align="center" style="text-align: center;">
 	<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/glare_1.webp" width="49.4%">
 	<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/glare_2.webp" width="49.4%">
 </p>
-
-[lush caves]: https://minecraft.fandom.com/wiki/Lush_Caves
 
 ## Spawning
 Glares can spawn only underground in lush cave biome when the light level is 1 or higher and only on certain blocks. They do not naturally spawn in any other biome.
