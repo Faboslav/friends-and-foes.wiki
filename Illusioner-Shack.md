@@ -1,5 +1,6 @@
-Illusioner Shack is a small structure which can be found in the following biomes: [Taiga](https://minecraft.fandom.com/wiki/Taiga) and [Old Growth Taiga](https://minecraft.fandom.com/wiki/Old_Growth_Taiga).
+Illusioner Shack is a small structure which can be found in the following biomes: Taiga and Old Growth Taiga.
 
-<p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/illusioner_shack.png?raw=true" alt="Illusioner Shack" title="Illusioner Shack">
-</p>
+<p align="center" style="text-align: center;">
+	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_1.webp" style="text-decoration: none;">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_1.webp">
+	</a>
