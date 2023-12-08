@@ -1,7 +1,12 @@
 A tuff golem is a small passive mob which can hold items for you. When holding right items it can attract certain mobs just like a player.
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" alt="Tuff Golem in the stronghold library" title="Tuff Golem in the stronghold library">
+<p align="center" style="text-align: center;">
+	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" style="text-decoration: none;">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" width="49.4%">
+	</a>
+	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp" style="text-decoration: none;">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp" width="49.4%">
+	</a>
 </p>
 
 ## Spawning
