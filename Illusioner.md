@@ -1,7 +1,12 @@
 An illusioner is a spell-casting illager armed with bow. He can be only found in illusioner shack structure and in raids.
 
-<p align="center">
-<img src="https://github.com/Faboslav/friends-and-foes/blob/master/.github/assets/images/illusioner.png?raw=true" alt="Shooting Illusioner" title="Shooting Illusioner">
+<p align="center" style="text-align: center;">
+	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_1.webp" style="text-decoration: none;">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_1.webp" width="49.4%">
+	</a>
+	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_2.webp" style="text-decoration: none;">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/illusioner_2.webp" width="49.4%">
+	</a>
 </p>
 
 ## Spawning
