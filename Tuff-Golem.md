@@ -2,10 +2,10 @@ A tuff golem is a small passive mob which can hold items for you. When holding r
 
 <p align="center" style="text-align: center;">
 	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" style="text-decoration: none;">
-		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" width="49.4%">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_1.webp" width="49.4%" alt="Tuff Golem holding enchanted book" title="Tuff Golem holding enchanted book">
 	</a>
 	<a href="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp" style="text-decoration: none;">
-		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp" width="49.4%">
+		<img src="https://raw.githubusercontent.com/Faboslav/friends-and-foes/master/.github/assets/media/images/tuff_golem_2.webp" width="49.4%" alt="Sleeping Tuff Golems" title="Sleeping Tuff Golems">
 	</a>
 </p>
 
