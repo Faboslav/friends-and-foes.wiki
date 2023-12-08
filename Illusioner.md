@@ -19,6 +19,7 @@ Illusioner spawned with illusioner shack do not naturally despawn (unless the wo
 Illusioners can spawn during raids by themselves or riding ravagers. Illusioners cannot spawn in raids in easy difficulty, because such raids have only three waves, while illusioners appear in the fifth wave and above.
 
 ## Drops
+* 1 [Totem of Illusion](https://github.com/Faboslav/friends-and-foes/wiki/Totem-of-Illusion). The Looting enchantment does not increase this drop, and it is always dropped, no matter if another mob killed it or not.
 * 0–2 arrows, with an increase by 1 with each level of looting, 0-5 maximum.
 * 0–1 Emerald if killed by the player, with an increase by 1 with each level of looting, 0-4 maximum.
 * 1 Ominous banner, if they spawn as a wave leader in raid or take an ominous banner on the ground.
