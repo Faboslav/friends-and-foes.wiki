@@ -12,7 +12,7 @@
 * [[Glare]]
 * [[Iceologer]]
 * [[Illusioner]]
-* [[Mauler (Great Hunger)]]
+* [[Mauler (The Great Hunger)]]
 * [[Moobloom]]
 * [[Rascal]]
 * [[Tuff Golem]]
