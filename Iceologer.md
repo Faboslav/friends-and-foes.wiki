@@ -7,7 +7,7 @@ An iceologer is a spell-casting illager armed with bow. He can be only found in 
 
 ## Spawning
 ### Iceologer Cabin
-Individual iceologers spawn during the generation of iceologer cabin structure. They do not respawn after their initial spawn.
+Individual iceologers spawn during the generation of iceologer cabin structure.
 
 Iceologers spawned with iceologer cabin do not naturally despawn (unless the world is switched to peaceful mode‌).
 
