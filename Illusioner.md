@@ -11,7 +11,7 @@ An illusioner is a spell-casting illager armed with bow. He can be only found in
 
 ## Spawning
 ### Illusioner Shack
-Individual illusioners spawn during the generation o illusioner shack structure.
+Individual illusioners spawn during the generation of illusioner shack structure.
 
 Illusioner spawned with illusioner shack do not naturally despawn (unless the world is switched to Peaceful mode‌).
 
